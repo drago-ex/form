@@ -12,8 +12,7 @@
 	"require": {
 		"php": ">=8.3 <9",
 		"nette/application": "^3.2",
-		"nette/forms": "^3.2",
-		"latte/latte": "^3.0"
+		"nette/forms": "^3.2"
 	},
 	"suggest": {
 		"drago-ex/translator": "Translates the labels and messages of the forms through the translator of the form."
@@ -32,13 +31,6 @@
 		}
 	},
 	"extra": {
-		"drago-tools": {
-			"install": {
-				"copy": {
-					"src/assets/latte": "app/Presentation/Accessory/Widget"
-				}
-			}
-		},
 		"drago-translator": {
 			"translation": "src/Form/Translate"
 		}
